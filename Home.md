@@ -1,1 +1,1 @@
-Welcome to the vtkPlotter wiki!
+Welcome to the vedo wiki!
